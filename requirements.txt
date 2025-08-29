@@ -1,0 +1,11 @@
+PyMuPDF
+faiss-cpu
+python-dotenv
+fastapi
+uvicorn
+numpy
+requests
+sentence-transformers
+torch
+transformers
+scikit-learn
